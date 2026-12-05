@@ -4,10 +4,6 @@ Atividade de Aprendizagem a Distância 2 (AD2) da disciplina de Programação pa
 
 A proposta era implementar a interface gráfica de um aplicativo à escolha. Escolhi o YouTube, com duas telas: o feed inicial e a tela do player. O projeto é só de interface, então vídeos, canais e visualizações são dados de exemplo.
 
-| Feed inicial | Filtro por categoria | Aba "Você" | Tela do player |
-|---|---|---|---|
-| ![Feed inicial](docs/tela-inicial.png) | ![Filtro Java](docs/filtro-java.png) | ![Aba Você](docs/tela-voce.png) | ![Player](docs/tela-player.png) |
-
 ## Demonstração
 
 Vídeo curto (cerca de 16 s) do app rodando no emulador: filtro por categoria, abertura do player e a aba "Você".
